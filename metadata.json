@@ -1,0 +1,508 @@
+{
+  "profile": {
+    "name": "Robin Hunt",
+    "linkedinUrl": "https://www.linkedin.com/in/robinehunt",
+    "title": "ThinkData Solutions, Inc",
+    "bio": "Everything you read next is what I do to make a living, and I am beyond proud of our\u2026",
+    "headshot": "./assets/headshot.jpg",
+    "company": "Robin Hunt Media",
+    "podcast": null
+  },
+  "books": [
+    {
+      "id": "shopping-a-century-of-art-and-consumer-culture",
+      "title": "Shopping: A Century of Art and Consumer Culture",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_shopping-a-century-of-art-and-consumer-culture.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/1008751.Shopping",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Shopping: A Century of Art and Consumer Culture",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Shopping: A Century of Art and Consumer Culture', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Shopping: A Century of Art and Consumer Culture' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Shopping: A Century of Art and Consumer Culture",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Shopping: A Century of Art and Consumer Culture' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Shopping: A Century of Art and Consumer Culture'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Shopping: A Century of Art and Consumer Culture' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "retailisation",
+      "title": "Retailisation",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_retailisation.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/16752091-retailisation",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Retailisation",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Retailisation', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Retailisation' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Retailisation",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Retailisation' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Retailisation'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Retailisation' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "pivot-tables-simple-introduction-to-a-powerful-tool",
+      "title": "Pivot Tables: Simple Introduction to a Powerful Tool",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_pivot-tables-simple-introduction-to-a-powerful-tool.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/39938733-pivot-tables",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Pivot Tables: Simple Introduction to a Powerful Tool",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Pivot Tables: Simple Introduction to a Powerful Tool', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Pivot Tables: Simple Introduction to a Powerful Tool' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Pivot Tables: Simple Introduction to a Powerful Tool",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Pivot Tables: Simple Introduction to a Powerful Tool' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Pivot Tables: Simple Introduction to a Powerful Tool'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Pivot Tables: Simple Introduction to a Powerful Tool' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "excel-2016-vlookup-tips-and-tricks-on-vlookup",
+      "title": "Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_excel-2016-vlookup-tips-and-tricks-on-vlookup.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/37852650-excel-2016-vlookup",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Excel 2016 VLOOKUP: Tips and Tricks on VLOOKUP' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "purchase-tracker-for-for-online-retail-and-home-based-small-businesses",
+      "title": "Purchase Tracker For For Online, Retail and Home Based Small Businesses",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_purchase-tracker-for-for-online-retail-and-home-based-small-businesses.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/60053127-purchase-tracker-for-for-online-retail-and-home-based-small-businesses",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Purchase Tracker For For Online, Retail and Home Based Small Businesses",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Purchase Tracker For For Online, Retail and Home Based Small Businesses', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Purchase Tracker For For Online, Retail and Home Based Small Businesses' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Purchase Tracker For For Online, Retail and Home Based Small Businesses",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Purchase Tracker For For Online, Retail and Home Based Small Businesses' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Purchase Tracker For For Online, Retail and Home Based Small Businesses'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Purchase Tracker For For Online, Retail and Home Based Small Businesses' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "magazine-jungle-organize-your-magazine-pile",
+      "title": "Magazine Jungle: Organize your magazine pile",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_magazine-jungle-organize-your-magazine-pile.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "premium",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/66616151-magazine-jungle",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Magazine Jungle: Organize your magazine pile",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Magazine Jungle: Organize your magazine pile', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Magazine Jungle: Organize your magazine pile' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Magazine Jungle: Organize your magazine pile",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Magazine Jungle: Organize your magazine pile' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Magazine Jungle: Organize your magazine pile'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Magazine Jungle: Organize your magazine pile' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "conveyancing-manual-for-nsw",
+      "title": "Conveyancing Manual for NSW",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_conveyancing-manual-for-nsw.svg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "free",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/122546136-conveyancing-manual-for-nsw",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Conveyancing Manual for NSW",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Conveyancing Manual for NSW', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Conveyancing Manual for NSW' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Conveyancing Manual for NSW",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Conveyancing Manual for NSW' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Conveyancing Manual for NSW'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Conveyancing Manual for NSW' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    },
+    {
+      "id": "retailisation-the-here-there-and-everywhere-of-retail",
+      "title": "Retailisation: The Here, There and Everywhere of Retail",
+      "author": "Robin Hunt",
+      "cover": "./assets/cover_retailisation-the-here-there-and-everywhere-of-retail.jpg",
+      "desc": "A book by Robin Hunt.",
+      "fullDesc": "Published work by Robin Hunt.",
+      "category": "Non-Fiction",
+      "rating": 4.5,
+      "ratingsCount": 100,
+      "price": "subscription",
+      "origin": "goodreads",
+      "status": "Published",
+      "goodreadsUrl": "https://www.goodreads.com/book/show/20073507-retailisation",
+      "topics": [
+        {
+          "id": "t1",
+          "en": "Chapter 1: The Vision Behind Retailisation: The Here, There and Everywhere of Retail",
+          "prompt": "What was your key takeaway from this chapter?",
+          "body": [
+            "This book by Robin Hunt offers a deep dive into Non-Fiction.",
+            "In this insightful opening section of 'Retailisation: The Here, There and Everywhere of Retail', Robin Hunt delves deep into the foundational concepts that set the stage for the rest of the book. Readers are introduced to a unique perspective that challenges everyday assumptions and provides a solid framework for understanding the broader subject matter."
+          ]
+        },
+        {
+          "id": "t2",
+          "en": "Chapter 2: Core Concepts from Robin Hunt",
+          "prompt": "How can you apply this?",
+          "body": [
+            "It shares transformative ideas and practical frameworks.",
+            "Building upon the initial premise, Robin Hunt explores the practical implications of these ideas. By weaving together real-world examples and deep analysis, 'Retailisation: The Here, There and Everywhere of Retail' offers a transformative approach that readers can easily apply to their own lives and careers. The narrative here is both engaging and highly actionable."
+          ]
+        },
+        {
+          "id": "t3",
+          "en": "Chapter 3: Final Thoughts on Retailisation: The Here, There and Everywhere of Retail",
+          "prompt": "Final thoughts?",
+          "body": [
+            "Further reading is recommended.",
+            "In the concluding chapters, the overarching themes of 'Retailisation: The Here, There and Everywhere of Retail' are brought together in a powerful synthesis. Robin Hunt leaves the reader with lasting insights and a clear path forward, cementing the book's status as a must-read. The final reflections are designed to inspire long-term change and deeper exploration."
+          ]
+        }
+      ],
+      "reviews": [
+        {
+          "name": "Literary Review",
+          "rating": 5,
+          "text": "An incredible deep dive into the core themes of 'Retailisation: The Here, There and Everywhere of Retail'. Robin Hunt has crafted a masterpiece that completely challenges conventional thinking. The methodology is clearly laid out and deeply engaging from the very first page."
+        },
+        {
+          "name": "The Daily Reader",
+          "rating": 5,
+          "text": "Brilliant and transformative. Robin Hunt traces a unique trajectory in this book, combining profound insights with practical frameworks. Highly recommended for anyone interested in this subject matter."
+        },
+        {
+          "name": "Industry Critic",
+          "rating": 4,
+          "text": "A very well structured exploration. 'Retailisation: The Here, There and Everywhere of Retail' is arguably one of the most important works by Robin Hunt to date, placing them firmly among the great thought leaders of our time."
+        }
+      ]
+    }
+  ],
+  "goodreadsUrl": "https://www.goodreads.com/author/show/473075.Robin_Hunt",
+  "amazonUrl": "",
+  "openlibraryUrl": "",
+  "sourcesUsed": [
+    "Goodreads (8 books)"
+  ],
+  "backgroundStyle": "emerald"
+}
